@@ -1,3 +1,4 @@
+
 # ⚡ ELKASARI DSP S3 — Firmware ESP32-S3 (2-In / 4-Out DLMS)
 
 <p align="center">
@@ -7,8 +8,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Board-ESP32--S3%20(PSRAM)-00e5ff?style=for-the-badge&logo=espressif" alt="ESP32-S3">
   <img src="https://img.shields.io/badge/Sample%20Rate-48kHz%20%2F%2024--Bit%20I2S-3ee89a?style=for-the-badge" alt="48kHz 24-Bit">
-  <img src="https://img.shields.io/badge/BLE-EDSP%20ANAM%202.4-blue?style=for-the-badge&logo=bluetooth" alt="BLE">
-  <img src="https://img.shields.io/badge/Trial-48%20Jam%20Gratis-ffc94a?style=for-the-badge" alt="Trial 48 Jam">
+  <img src="https://img.shields.io/badge/BLE-EDSP%20AXXX%202.4-blue?style=for-the-badge&logo=bluetooth" alt="BLE">
+  <img src="https://img.shields.io/badge/Trial-48%20Jam%20Gratis%20Selamanya-ffc94a?style=for-the-badge" alt="Trial 48 Jam">
 </p>
 
 ---
@@ -17,8 +18,10 @@
 
 Firmware **ELKASARI DSP S3** mengubah modul **ESP32-S3 + 1× ADC PCM1808 + 2× DAC PCM5102A** menjadi prosesor audio **DLMS 2-Input 4-Output** berkinerja tinggi. Seluruh pemrosesan audio real-time dijalankan terpisah di inti DSP (`Core 0`) sehingga suara tetap jernih, stabil, dan bebas putus-putus saat Anda melakukan *tuning* lewat tombol/rotary di box maupun lewat HP melalui Bluetooth.
 
-* 🌐 **Dashboard Kontrol (Tanpa Install APK):** 👉 **[Buka Web Dashboard (indexGR.html)](./indexGR.html)**
-* 📖 **Skema & Panduan Perakitan Hardware:** 👉 **[readme_elkasari_dsp.html](https://erul46.github.io/EDSP32S3/readme_elkasari_dsp.html)**
+* 🌐 **Dashboard Kontrol (Tanpa Install APK):** 👉 **[Buka Web Dashboard ](https://erul46.github.io/EDSP32S3/)**
+* 📱 **Aplikasi Dashboard Kontrol (Install APK):** 👉 
+ **[Download aplikasi ](https://github.com/erul46/elkasari)**
+* 📖 **Skema & Panduan Perakitan Hardware:** 👉 **[Dokumentasi](https://erul46.github.io/EDSP32S3/readme_elkasari_dsp.html)**
 
 ---
 
