@@ -67,9 +67,9 @@ File rilis yang tersedia merupakan **Merged Binary (`.bin`)**, sehingga **tidak 
 1. Unduh file firmware `eDSP v5.6.zip / .bin` dari halaman **[Releases](../../releases)** repositori ini.
 2. Sambungkan **ESP32-S3** ke komputer melalui port **USB-C (UART / OTG)** dalam mode download (jika tidak otomatis masuk mode boot, tahan tombol **BOOT**, tekan **RST**, lalu lepas **BOOT**).
 3. Flash file firmware (Alamat flash non merged)
- elkasari_dsp_v5.6.cpp.bootloader.bin 0x0
- elkasari_dsp_v5.6.cpp.partitions.bin 0x8000
- elkasari_dsp_v5.6.cpp.bin            0x10000
+ elkasari_dsp_v5.6.cpp.bootloader.bin `0x0`
+ elkasari_dsp_v5.6.cpp.partitions.bin `0x8000`
+ elkasari_dsp_v5.6.cpp.bin            `0x10000`
 4. atau Flash file firmware merged jika tersedia `singgle_frimware_merged.bin` ke alamat **`0x0`** (baudrate `460800` atau `921600`):
    ```bash
    esptool.py --chip esp32s3 --baud 460800 write_flash -z 0x0 elkasari_dsp_s3_merged.bin
