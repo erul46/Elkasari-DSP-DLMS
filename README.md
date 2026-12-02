@@ -99,7 +99,6 @@ Cara Aktivasi ke Mode Full:
 
 📞 Pemesanan Lisensi, Reseller & Dukungan Teknis
 
-  - 💬 WhatsApp (ELKASARI AUDIO): 0813-1857-4216
-  - 📖 Dokumentasi Wiring Lengkap: readme_elkasari_dsp.html
+  - 💬 WhatsApp (ELKASARI AUDIO): `0813-1857-4216`
 
 ___
