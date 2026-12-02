@@ -1,4 +1,4 @@
-ya
+
 # ⚡ ELKASARI DSP S3 — Firmware ESP32-S3 (2-In / 4-Out DLMS)
 
 <p align="center">
@@ -73,3 +73,33 @@ File rilis yang tersedia merupakan **Merged Binary (`.bin`)**, sehingga **tidak 
 4. atau Flash file firmware merged jika tersedia `singgle_frimware_merged.bin` ke alamat **`0x0`** (baudrate `460800` atau `921600`):
    ```bash
    esptool.py --chip esp32s3 --baud 460800 write_flash -z 0x0 elkasari_dsp_s3_merged.bin
+
+🔑 Mode Trial 48 Jam & Aktivasi Full
+
+Firmware ini bisa langsung dicoba Gratis selama 48 Jam pemakaian aktif setelah
+di-flash agar Anda dapat menguji wiring dan kualitas suaranya terlebih dahulu:
+
+  - Mode Trial (48 Jam): Aktif Routing, Fase, Mixer, Crossover hingga 24 dB/oct,
+    PEQ 5-Band, Delay maks. 5.0 ms, serta Load Preset Bank 1–2.
+  - Mode Full (Permanen Offline): Membuka seluruh fitur penuh (9-Band PEQ,
+    Slope 48 dB/oct, Delay 100 ms, Dynamic Limiter + GR Meter, Subharmonic
+    Glerr, dan Save 8 Bank Preset) selamanya tanpa koneksi internet.
+    - Jika masa trial habis perangkat tetap bisa di gunakan dengan batas volume -12db
+
+Cara Aktivasi ke Mode Full:
+
+1.  Cek Device ID unik board Anda melalui:
+      - Layar OLED: masuk menu 6. SYSTEM → Info Lisensi, atau
+      - Web Dashboard: hubungkan Bluetooth EDSP AXXXX 2.4, lalu buka TOOLS →
+        SETUP & LISENSI.
+2.  Kirimkan Device ID tersebut ke kontak resmi di bawah untuk mendapatkan kode
+    aktivasi.
+3.  Tempel kode aktivasi di menu TOOLS → SETUP & LISENSI, lalu tekan AKTIVASI
+    KODE.
+
+📞 Pemesanan Lisensi, Reseller & Dukungan Teknis
+
+  - 💬 WhatsApp (ELKASARI AUDIO): 0813-1857-4216
+  - 📖 Dokumentasi Wiring Lengkap: readme_elkasari_dsp.html
+
+___
