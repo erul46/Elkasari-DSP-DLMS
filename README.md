@@ -22,6 +22,7 @@ Firmware **ELKASARI DSP S3** mengubah modul **ESP32-S3 + 1× ADC PCM1808 + 2× D
 * 📱 **Aplikasi Dashboard Kontrol (Install APK):** 👉 
  **[Download aplikasi ](https://github.com/erul46/elkasari)**
 * 📖 **Skema & Panduan Perakitan Hardware:** 👉 **[Dokumentasi](https://erul46.github.io/EDSP32S3/readme_elkasari_dsp.html)**
+* **flash firmware tanpa aplikasi tambahan** ⚡ **[Web Flasher](https://erul46.github.io/EDSP32S3/flasher.html)**
 
 ---
 
@@ -74,6 +75,8 @@ File rilis yang tersedia merupakan **Merged Binary (`.bin`)**, sehingga **tidak 
    ```bash
    esptool.py --chip esp32s3 --baud 460800 write_flash -z 0x0 elkasari_dsp_s3_merged.bin
 
+* **flash firmware tanpa aplikasi tambahan** ⚡ **[Web Flasher](https://erul46.github.io/EDSP32S3/flasher.html)**
+  
 🔑 Mode Trial 48 Jam & Aktivasi Full
 
 Firmware ini bisa langsung dicoba Gratis selama 48 Jam pemakaian aktif setelah
